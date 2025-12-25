@@ -1,5 +1,43 @@
+# Terraform directories
 .terraform/
+.terraform.lock.hcl
+
+# Terraform state files (VERY IMPORTANT)
+terraform.tfstate
+terraform.tfstate.*
 *.tfstate
 *.tfstate.backup
+
+# Backend override files
+backend.tf
+backend.hcl
+*.backend
+
+# Variable files with secrets
 terraform.tfvars
-.crash.log
+*.tfvars
+*.auto.tfvars
+
+# AWS credentials
+.aws/
+aws-credentials.txt
+credentials
+config
+
+# SSH keys
+*.pem
+*.ppk
+*.key
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS / IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
